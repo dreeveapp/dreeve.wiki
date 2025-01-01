@@ -38,3 +38,7 @@ FTP_VALUES='{
 * For activities registered between `2023-01-01` and `2023-04-02` the FTP value `200` will be used
 * For activities registered between `2023-04-03` and `2024-11-20` the FTP value `209` will be used
 * For activities registered on or after `2024-11-21` the FTP value `243` will be used
+
+## What does the error `Invalid FTP_VALUES detected in .env file. Make sure the string is valid JSON` mean?
+
+This means the `FTP_VALUES` in your .env file is not valid JSON. Use a [JSON validator](https://jsonformatter.org/) to validate your JSON

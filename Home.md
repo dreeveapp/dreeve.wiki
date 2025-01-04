@@ -1,6 +1,6 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/robiningelbrecht/strava-statistics/master/public/assets/images/strava.png"
-         alt="Strava">
+    <img src="https://raw.githubusercontent.com/robiningelbrecht/strava-statistics/master/public/assets/images/logo.png" width="250"
+         alt="Logo">
 </p>
 
 <p align="center">
@@ -54,6 +54,12 @@ FTP_VALUES='{
 * For activities registered between `2023-01-01` and `2023-04-02` the FTP value `200` will be used
 * For activities registered between `2023-04-03` and `2024-11-20` the FTP value `209` will be used
 * For activities registered on or after `2024-11-21` the FTP value `243` will be used
+
+Leave this value empty if you do not know what FTP is or you don't need it:
+
+```bash
+FTP_VALUES='[]'
+```
 
 ## What does the error `Invalid FTP_VALUES detected in .env file. Make sure the string is valid JSON` mean?
 

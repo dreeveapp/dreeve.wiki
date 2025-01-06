@@ -14,6 +14,11 @@
 
 ---
 
+* [Why does it take so long to import my data?](/robiningelbrecht/strava-statistics/wiki#why-does-it-take-so-long-to-import-my-data)
+* [How do the `ATHLETE_WEIGHTS` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-athlete_weights-in-the-env-file-work)
+* [How do the `FTP_VALUES` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-ftp_values-in-the-env-file-work)
+* [Is dark mode supported?](/robiningelbrecht/strava-statistics/wiki#is-dark-mode-supported)
+
 ## Why does it take so long to import my data?
 
 Running the import for the first time can take a while, depending on how many activities you have on Strava. Strava's API has a `rate limit` of `100 request per 15 minutes` and a `1000 requests per day`. We have to make sure this limit is not exceeded. See https://developers.strava.com/docs/rate-limits/. The app makes sure their is enough time between each request to not hit the 15 minute limit.

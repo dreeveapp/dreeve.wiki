@@ -1,4 +1,4 @@
-This is the list of sport types that can be used in the `.env` file.
+This is the list of sport types supported in the `.env` file. Make sure the values are exactly the same, they are case sensitive.
 
 ```bash
 SPORT_TYPES_TO_IMPORT='[...]'

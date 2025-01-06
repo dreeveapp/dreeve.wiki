@@ -14,6 +14,12 @@
 
 ---
 
+## Why does it take so long to import my data?
+
+Running the import for the first time can take a while, depending on how many activities you have on Strava. Strava's API has a rate limit of `100 request per 15 minutes` and a `1000 requests per day`. We have to make sure this limit is not exceeded. See https://developers.strava.com/docs/rate-limits/. The app makes sure their is enough time between each request to not hit the 15 minute limit.
+
+If you have more than 500 activities, you might run into the daily rate limit. If you do so, the app will import the remaining activities the next day(s).
+
 ## How do the `ATHLETE_WEIGHTS` in the .env file work?
 
 The `ATHLETE_WEIGHTS` are meant to represent a history or evolution of your body weight. They are needed to be able to calculate your relative power. Consider following example:

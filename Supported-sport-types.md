@@ -1,3 +1,9 @@
+This is the list of sport types that can be used in the `.env` file.
+
+```bash
+SPORT_TYPES_TO_IMPORT='[...]'
+```
+
 ## Cycling
 
 * Ride

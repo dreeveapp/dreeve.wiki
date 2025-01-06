@@ -1,2 +1,2 @@
-* [Home](/wiki)
-* Errors
+* [Home](/robiningelbrecht/strava-statistics/wiki)
+* [Errors](/robiningelbrecht/strava-statistics/errors)

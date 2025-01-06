@@ -57,3 +57,7 @@ If you do not know what FTP is or you don't need it, leave this value empty:
 ```bash
 FTP_VALUES='[]'
 ```
+
+## Is dark mode supported?
+
+No, dark mode is not supported (anymore). There were too much issues rendering the charts properly in dark mode. If you really want to use the app in dark mode, I advise you to install [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh)

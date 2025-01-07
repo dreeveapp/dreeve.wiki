@@ -17,6 +17,7 @@
 * [Why does it take so long to import my data?](/robiningelbrecht/strava-statistics/wiki#why-does-it-take-so-long-to-import-my-data)
 * [How do the `ATHLETE_WEIGHTS` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-athlete_weights-in-the-env-file-work)
 * [How do the `FTP_VALUES` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-ftp_values-in-the-env-file-work)
+* [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/strava-statistics/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
 * [Is dark mode supported?](/robiningelbrecht/strava-statistics/wiki#is-dark-mode-supported)
 
 ## Why does it take so long to import my data?

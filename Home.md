@@ -63,6 +63,10 @@ If you do not know what FTP is or you don't need it, leave this value empty:
 FTP_VALUES='[]'
 ```
 
+## A segment not tagged as a KOM in the segment filter?
+
+[Open a new issue](https://github.com/robiningelbrecht/strava-statistics/issues/new?assignees=robiningelbrecht&labels=improvement&projects=&template=report-missing-kom-segment.md&title=) and reference the Strava segment
+
 ## Is dark mode supported?
 
 No, dark mode is not supported (anymore). There were too much issues rendering the charts properly in dark mode. If you really want to use the app in dark mode, I advise you to install [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh)

@@ -24,7 +24,9 @@
 
 Running the import for the first time can take a while, depending on how many activities you have on Strava. Strava's API has a `rate limit` of `100 request per 15 minutes` and a `1000 requests per day`. We have to make sure this limit is not exceeded. See https://developers.strava.com/docs/rate-limits/. The app makes sure their is enough time between each request to not hit the 15 minute limit.
 
-If you have more than 500 activities, you might run into the daily rate limit. If you do so, the app will import the remaining activities the next day(s).
+By default the app will only import 250 new activities per run to avoid hitting rate limits. You can change this number in the `.env` file. If you still hit the daily rate limit, the app will automatically import the remaining activities the next day(s). 
+
+If you hit the daily rate limit, you won't be able to build the HTML files until the next successful import. The HTML cannot be built properly with partially imported data.
 
 ## How do the `ATHLETE_WEIGHTS` in the .env file work?
 

@@ -46,7 +46,7 @@ ATHLETE_WEIGHTS='{
 * For activities registered on or after `2024-11-21` the weight `69.2` will be used
 
 > [!WARNING]
-> After each change to these values, you need to run the app:strava:import-data command again
+> After each change to these values, you need to run the `app:strava:import-data` command again
 
 ## How do the `FTP_VALUES` in the .env file work?
 
@@ -71,7 +71,7 @@ FTP_VALUES='[]'
 ```
 
 > [!WARNING]
-> After each change to these values, you need to run the app:strava:import-data command again
+> After each change to these values, you need to run the `app:strava:import-data` command again
 
 ## A segment not tagged as a KOM in the segment filter?
 

@@ -45,6 +45,9 @@ ATHLETE_WEIGHTS='{
 * For activities registered between `2023-04-03` and `2024-11-20` the weight `74.6` will be used
 * For activities registered on or after `2024-11-21` the weight `69.2` will be used
 
+> [!WARNING]
+> After each change to these values, you need to run the app:strava:import-data command again
+
 ## How do the `FTP_VALUES` in the .env file work?
 
 The `FTP_VALUES` are meant to represent a history or evolution of your FTP. They are needed to be able to calculate activity intensity. Consider following example:
@@ -66,6 +69,9 @@ If you do not know what FTP is or you don't need it, leave this value empty:
 ```bash
 FTP_VALUES='[]'
 ```
+
+> [!WARNING]
+> After each change to these values, you need to run the app:strava:import-data command again
 
 ## A segment not tagged as a KOM in the segment filter?
 

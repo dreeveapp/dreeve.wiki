@@ -24,16 +24,16 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - /srv/storage/strava/ofelia:/ofelia:rw
+      - ./storage/ofelia:/ofelia:rw
     labels:
       ofelia.save-folder: /ofelia
   app:
     image: robiningelbrecht/strava-statistics:latest
     env_file: ./.env
     volumes:
-      - /srv/storage/strava/build:/var/www/build:rw
-      - /srv/storage/strava/database:/var/www/storage/database:rw
-      - /srv/storage/strava/files:/var/www/storage/files:rw
-      - ./refresh.sh:/bin/refresh.sh
+      - ./build:/var/www/build
+      - ./storage/database:/var/www/storage/database
+      - ./storage/files:/var/www/storage/files
     ports:
       - 8180:8080
     labels:

@@ -23,7 +23,6 @@ services:
     command: daemon --docker
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
-      - /srv/storage/strava/ofelia:/ofelia:rw
       - ./storage/ofelia:/ofelia:rw
     labels:
       ofelia.save-folder: /ofelia

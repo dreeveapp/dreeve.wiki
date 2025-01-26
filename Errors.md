@@ -1,6 +1,6 @@
 ## What does the error `SQLSTATE[HY000] [14] unable to open database file` mean and how can I fix it?
 
-If you encounter this error, it means the container does not have permissions to write to the host system. There's an https://github.com/robiningelbrecht/strava-statistics/issues/57 to investigate this. In the mean time, you can run following commands to fix this manually:
+If you encounter this error, it means the container does not have permissions to write to the host system. There's an [open issue](https://github.com/robiningelbrecht/strava-statistics/issues/57) to investigate this. In the mean time, you can run following commands to fix this manually:
 
 ```bash
 > chmod -R 777 storage/database

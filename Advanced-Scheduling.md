@@ -18,6 +18,10 @@ printf "AUTO CRON"
 
 from the example cron schedule.
 
-After making changes to `abc` you will need to restart the container for the changes to take effect.
+To check if your schedule was applied in the container crontab, you can run
 
-You may want to also [set correct file permissions](/robiningelbrecht/strava-statistics/wiki/File-Permissions) for the crontab file.
+```bash
+docker compose exec app crontab -u abc -l
+```
+
+After making changes to `abc` you will need to restart the container for the changes to take effect. You may want to also [set correct file permissions](/robiningelbrecht/strava-statistics/wiki/File-Permissions) for the crontab file.

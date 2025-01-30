@@ -20,4 +20,4 @@ from the example cron schedule.
 
 After making changes to `abc` you will need to restart the container for the changes to take effect.
 
-You may want to also [set correct file permissions](#file-permissions) for the crontab file.
+You may want to also [set correct file permissions](/robiningelbrecht/strava-statistics/wiki/File-Permissions) for the crontab file.

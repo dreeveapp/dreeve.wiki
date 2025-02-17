@@ -45,6 +45,12 @@ SPORT_TYPES_TO_IMPORT='[]'
 * IceSkate
 * Snowboard
 * Snowshoe
+
+## Skating
+
+* InlineSkate
+* RollerSki
+* Skateboard
     
 ## Other
 
@@ -52,17 +58,14 @@ SPORT_TYPES_TO_IMPORT='[]'
 * Crossfit
 * Elliptical
 * Golf
-* InlineSkate
 * Handcycle
 * HighIntensityIntervalTraining
 * Pickleball
 * Pilates
 * Racquetball
 * RockClimbing
-* RollerSki
 * VirtualRow
 * Sail
-* Skateboard
 * Soccer
 * Squash
 * StairStepper

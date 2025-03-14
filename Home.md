@@ -31,7 +31,7 @@ By default the app will only import `250 new activities per run` to avoid hittin
 
 ## How does the `ATHLETE_WEIGHT_HISTORY` in the .env file work?
 
-The `ATHLETE_WEIGHT_HISTORY` are meant to represent a history or evolution of your body weight. They are needed to be able to calculate your relative power. Consider following example:
+The `ATHLETE_WEIGHT_HISTORY` is meant to represent a history or evolution of your body weight. It is needed to be able to calculate your relative power. Consider following example:
 
 ```bash
 ATHLETE_WEIGHT_HISTORY='{
@@ -50,7 +50,7 @@ ATHLETE_WEIGHT_HISTORY='{
 
 ## How does the `FTP_HISTORY` in the .env file work?
 
-The `FTP_HISTORY` are meant to represent a history or evolution of your FTP. They are needed to be able to calculate activity intensity. Consider following example:
+The `FTP_HISTORY` is meant to represent a history or evolution of your FTP. It is needed to be able to calculate activity intensity. Consider following example:
 
 ```bash
 FTP_HISTORY='{

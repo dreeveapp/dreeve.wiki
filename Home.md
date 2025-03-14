@@ -15,8 +15,8 @@
 ---
 
 * [Why does it take so long to import my data?](/robiningelbrecht/strava-statistics/wiki#why-does-it-take-so-long-to-import-my-data)
-* [How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-athlete_weight_history-in-the-env-file-work)
-* [How do the `FTP_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-ftp_history-in-the-env-file-work)
+* [How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-does-the-athlete_weight_history-in-the-env-file-work)
+* [How do the `FTP_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-does-the-ftp_history-in-the-env-file-work)
 * [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/strava-statistics/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
 * [Is dark mode supported?](/robiningelbrecht/strava-statistics/wiki#is-dark-mode-supported)
 
@@ -29,7 +29,7 @@ By default the app will only import `250 new activities per run` to avoid hittin
 > [!IMPORTANT]
 > If you hit the daily rate limit, you won't be able to build the HTML files until the next successful import. The HTML cannot be built properly with partially imported data.
 
-## How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?
+## How does the `ATHLETE_WEIGHT_HISTORY` in the .env file work?
 
 The `ATHLETE_WEIGHT_HISTORY` are meant to represent a history or evolution of your body weight. They are needed to be able to calculate your relative power. Consider following example:
 
@@ -48,7 +48,7 @@ ATHLETE_WEIGHT_HISTORY='{
 > [!WARNING]
 > After each change to these values, you need to run the `app:strava:import-data` command again
 
-## How do the `FTP_HISTORY` in the .env file work?
+## How does the `FTP_HISTORY` in the .env file work?
 
 The `FTP_HISTORY` are meant to represent a history or evolution of your FTP. They are needed to be able to calculate activity intensity. Consider following example:
 

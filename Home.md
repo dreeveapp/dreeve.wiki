@@ -15,8 +15,8 @@
 ---
 
 * [Why does it take so long to import my data?](/robiningelbrecht/strava-statistics/wiki#why-does-it-take-so-long-to-import-my-data)
-* [How do the `ATHLETE_WEIGHTS` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-athlete_weights-in-the-env-file-work)
-* [How do the `FTP_VALUES` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-ftp_values-in-the-env-file-work)
+* [How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-athlete_weights-in-the-env-file-work)
+* [How do the `FTP_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-do-the-ftp_values-in-the-env-file-work)
 * [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/strava-statistics/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
 * [Is dark mode supported?](/robiningelbrecht/strava-statistics/wiki#is-dark-mode-supported)
 
@@ -29,12 +29,12 @@ By default the app will only import `250 new activities per run` to avoid hittin
 > [!IMPORTANT]
 > If you hit the daily rate limit, you won't be able to build the HTML files until the next successful import. The HTML cannot be built properly with partially imported data.
 
-## How do the `ATHLETE_WEIGHTS` in the .env file work?
+## How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?
 
-The `ATHLETE_WEIGHTS` are meant to represent a history or evolution of your body weight. They are needed to be able to calculate your relative power. Consider following example:
+The `ATHLETE_WEIGHT_HISTORY` are meant to represent a history or evolution of your body weight. They are needed to be able to calculate your relative power. Consider following example:
 
 ```bash
-ATHLETE_WEIGHTS='{
+ATHLETE_WEIGHT_HISTORY='{
     "2024-11-21": 69.2,
     "2023-04-03": 74.6,
     "2023-01-01": 70.3
@@ -48,12 +48,12 @@ ATHLETE_WEIGHTS='{
 > [!WARNING]
 > After each change to these values, you need to run the `app:strava:import-data` command again
 
-## How do the `FTP_VALUES` in the .env file work?
+## How do the `FTP_HISTORY` in the .env file work?
 
-The `FTP_VALUES` are meant to represent a history or evolution of your FTP. They are needed to be able to calculate activity intensity. Consider following example:
+The `FTP_HISTORY` are meant to represent a history or evolution of your FTP. They are needed to be able to calculate activity intensity. Consider following example:
 
 ```bash
-FTP_VALUES='{
+FTP_HISTORY='{
     "2024-11-21": 243,
     "2023-04-03": 209,
     "2023-01-01": 200

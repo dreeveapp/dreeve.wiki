@@ -26,9 +26,6 @@ Running the import for the first time can take a while, depending on how many ac
 
 By default the app will only import `250 new activities per run` to avoid hitting rate limits. You can change this number in the `.env` file. If you still hit the daily rate limit, the app will automatically import the remaining activities the next day(s). 
 
-> [!IMPORTANT]
-> If you hit the daily rate limit, you won't be able to build the HTML files until the next successful import. The HTML cannot be built properly with partially imported data.
-
 ## How does the `ATHLETE_WEIGHT_HISTORY` in the .env file work?
 
 The `ATHLETE_WEIGHT_HISTORY` is meant to represent a history or evolution of your body weight. It is needed to be able to calculate your relative power. Consider following example:

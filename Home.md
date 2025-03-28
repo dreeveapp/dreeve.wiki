@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/assets/images/logo.svg" width="250" alt="Logo" >
+  <img src="https://github.com/robiningelbrecht/statistics-for-strava/raw/master/public/assets/images/logo.svg" width="250" alt="Logo" >
 </p>
 
 <h1 align="center">Statistics for Strava</h1>

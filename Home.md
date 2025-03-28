@@ -1,25 +1,26 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/robiningelbrecht/strava-statistics/master/public/assets/images/logo.svg" width="250"
-         alt="Logo">
+  <img src="public/assets/images/logo.svg" width="250" alt="Logo" >
 </p>
 
+<h1 align="center">Statistics for Strava</h1>
+
 <p align="center">
-<a href="https://github.com/robiningelbrecht/strava-statistics/actions/workflows/ci.yml"><img src="https://github.com/robiningelbrecht/strava-statistics/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-<a href="https://github.com/robiningelbrecht/strava-statistics/actions/workflows/docker-image.yml"><img src="https://github.com/robiningelbrecht/strava-statistics/actions/workflows/docker-image.yml/badge.svg" alt="Publish Docker image"></a>
-<a href="https://raw.githubusercontent.com/robiningelbrecht/strava-statistics/refs/heads/master/LICENSE"><img src="https://img.shields.io/github/license/robiningelbrecht/strava-statistics?color=428f7e&logo=open%20source%20initiative&logoColor=white" alt="License"></a>
+<a href="https://github.com/robiningelbrecht/statistics-for-strava/actions/workflows/ci.yml"><img src="https://github.com/robiningelbrecht/statistics-for-strava/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="https://github.com/robiningelbrecht/statistics-for-strava/actions/workflows/docker-image.yml"><img src="https://github.com/robiningelbrecht/statistics-for-strava/actions/workflows/docker-image.yml/badge.svg" alt="Publish Docker image"></a>
+<a href="https://raw.githubusercontent.com/robiningelbrecht/statistics-for-strava/refs/heads/master/LICENSE"><img src="https://img.shields.io/github/license/robiningelbrecht/statistics-for-strava?color=428f7e&logo=open%20source%20initiative&logoColor=white" alt="License"></a>
 <a href="https://hub.docker.com/r/robiningelbrecht/strava-statistics"><img src="https://img.shields.io/docker/image-size/robiningelbrecht/strava-statistics" alt="Docker Image Size"></a>
 <a href="https://hub.docker.com/r/robiningelbrecht/strava-statistics"><img src="https://img.shields.io/docker/pulls/robiningelbrecht/strava-statistics" alt="Docker pulls"></a>
 <a href="https://hub.docker.com/r/robiningelbrecht/strava-statistics"><img src="https://img.shields.io/docker/v/robiningelbrecht/strava-statistics?sort=semver" alt="Docker version"></a>
-<a href="https://discord.gg/Nag7cebP"><img src="https://img.shields.io/badge/Statistics%20for%20Strava-%235865F4?logo=discord&logoColor=%23ffffff&label=%20&labelColor=585858" alt="Discord server"></a>
+<a href="https://discord.gg/Nag7cebP"><img src="https://img.shields.io/badge/Statistics%20for%20Strava-%235865F4?logo=discord&logoColor=%23ffffff&label=%20&labelColor=585858" alt="Discord server"></a>  
 </p>
 
 ---
 
-* [Why does it take so long to import my data?](/robiningelbrecht/strava-statistics/wiki#why-does-it-take-so-long-to-import-my-data)
-* [How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-does-the-athlete_weight_history-in-the-env-file-work)
-* [How do the `FTP_HISTORY` in the .env file work?](/robiningelbrecht/strava-statistics/wiki#how-does-the-ftp_history-in-the-env-file-work)
-* [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/strava-statistics/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
-* [Is dark mode supported?](/robiningelbrecht/strava-statistics/wiki#is-dark-mode-supported)
+* [Why does it take so long to import my data?](/robiningelbrecht/statistics-for-strava/wiki#why-does-it-take-so-long-to-import-my-data)
+* [How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-athlete_weight_history-in-the-env-file-work)
+* [How do the `FTP_HISTORY` in the .env file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-ftp_history-in-the-env-file-work)
+* [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/statistics-for-strava/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
+* [Is dark mode supported?](/robiningelbrecht/statistics-for-strava/wiki#is-dark-mode-supported)
 
 ## Why does it take so long to import my data?
 
@@ -73,7 +74,7 @@ FTP_VALUES='[]'
 
 ## A segment not tagged as a KOM in the segment filter?
 
-[Open a new issue](https://github.com/robiningelbrecht/strava-statistics/issues/new?assignees=robiningelbrecht&labels=improvement&projects=&template=report-missing-kom-segment.md&title=) and reference the Strava segment
+[Open a new issue](https://github.com/robiningelbrecht/statistics-for-strava/issues/new?assignees=robiningelbrecht&labels=improvement&projects=&template=report-missing-kom-segment.md&title=) and reference the Strava segment
 
 ## Is dark mode supported?
 

@@ -1,0 +1,69 @@
+# Gear Maintenance
+
+Keep track of your gear and stay on top of maintenance tasks with our **Gear Maintenance** feature. It allows you to:
+
+- Automatically tag your Strava activities based on gear usage.
+- Monitor usage-based or time-based maintenance intervals.
+- Visualize components and tasks with custom images.
+- Organize everything via a simple YAML configuration.
+
+---
+
+## 🧠 How It Works
+
+* Every time a Strava activity is synced, the system checks if the activity involves any of your tracked gear.
+* It then calculates the usage of each attached component.
+* If the Strava activity title contains one of the configured hashtags, the app will reset the maintenance task and counters from the next activity onwards and will start re-tracking from 0 again.
+
+## 📦 Setup
+
+In your YAML config, set `enabled` to `true`:
+
+```yaml
+enabled: true
+```
+
+## 🔩 Components
+
+Each component represents a part of your gear that you want to track, such as a chain, cassette, or brake pads.
+
+```yaml
+- tag: 'chain'                 # Unique ID for the component
+  label: 'Some cool chain'     # Friendly name for the UI
+  imgSrc: 'chain.png'          # Optional image file in the same directory
+  attachedTo:
+    - 'g12337767'              # One or more Strava gear IDs
+  maintenance:
+    - tag: lubed               # Unique ID for the task
+      label: Lube              # Friendly name
+      interval:
+        value: 500
+        unit: km               # km, mi, hours, or days
+
+```
+
+Adding the tag `#sfs-chain-lubed` to your Strava activity title will reset the maintenance task and counters from the next activity onwards.
+
+## ⚙️ Gears
+
+Define your Strava gear and associate images to display in the UI.
+
+```yaml
+gears:
+  - gearId: 'g12337767'
+    imgSrc: 'gear1.png'
+```
+
+Make sure the gearId matches your Strava gear, and the image is located in the same directory as this YAML config.
+
+## ✅ Best Practices
+
+* Keep tag values short and unique across all components and tasks.
+* Be consistent with your hashtags
+* Group components logically under relevant gear items.
+* Choose intuitive labels and meaningful intervals to make maintenance easy.
+
+## 🚀 Coming Soon
+
+* Automatic notifications when maintenance is due
+* Detailed usage history per component

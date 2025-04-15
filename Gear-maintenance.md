@@ -26,10 +26,11 @@ services:
 ```
 
 * Create a new file `config.yml` in `./storage/gear-maintenance`
-* In your YAML config, set `enabled` to `true`:
+* Add the following to your YAML config:
 
 ```yaml
-enabled: true
+enabled: false
+hashtagPrefix: 'sfs'
 ```
 
 * You’ll now see a new button in the top-right corner of the Gear Stats page.

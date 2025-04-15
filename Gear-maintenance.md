@@ -41,6 +41,7 @@ Each component represents a part of your gear that you want to track, such as a 
 ```
 
 Adding the tag `#sfs-chain-lubed` to your Strava activity title will reset the maintenance task and counters from the next activity onwards.
+There's a complete example of a config file [in the repository](https://github.com/robiningelbrecht/statistics-for-strava/blob/master/gear-maintenance.example.yml).
 
 ## ⚙️ Gears
 

@@ -15,13 +15,24 @@ Keep track of your gear and stay on top of maintenance tasks with our **Gear Mai
 
 ## 📦 Setup
 
-In your YAML config, set `enabled` to `true`:
+* Make sure you referenced the directory where you want to manage your config as a volume
+
+```yaml
+services:
+  app:
+    image: robiningelbrecht/strava-statistics:latest
+    volumes:
+      - ./storage/gear-maintenance:/var/www/storage/gear-maintenance
+```
+
+* Create a new file `config.yml` in `./storage/gear-maintenance`
+* In your YAML config, set `enabled` to `true`:
 
 ```yaml
 enabled: true
 ```
 
-You’ll now see a new button in the top-right corner of the Gear Stats page.
+* You’ll now see a new button in the top-right corner of the Gear Stats page.
 
 ## 🔩 Components
 

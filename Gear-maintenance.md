@@ -61,6 +61,15 @@ Make sure the gearId matches your Strava gear, and the image is located in the s
 * Group components logically under relevant gear items.
 * Choose intuitive labels and meaningful intervals to make maintenance easy.
 
+🔍 How to Find Your Gear ID in Strava
+
+To attach components to specific gear in your config, you’ll need the gear ID from Strava. Here’s how to find it:
+
+* Go to [strava.com](https://www.strava.com/) and log in.
+* Click your profile picture > Settings > My Gear.
+* Click on the name of the gear (e.g. your bike).
+* Look at the URL — the gear ID is the last part of it: https://www.strava.com/gear/g12345678
+
 ## 🚀 Coming Soon
 
 * Automatic notifications when maintenance is due

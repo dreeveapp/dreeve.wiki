@@ -21,6 +21,8 @@ In your YAML config, set `enabled` to `true`:
 enabled: true
 ```
 
+You’ll now see a new button in the top-right corner of the Gear Stats page.
+
 ## 🔩 Components
 
 Each component represents a part of your gear that you want to track, such as a chain, cassette, or brake pads.

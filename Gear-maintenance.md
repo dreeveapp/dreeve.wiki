@@ -1,6 +1,6 @@
 Keep track of your gear and stay on top of maintenance tasks with our **Gear Maintenance** feature. It allows you to:
 
-- Automatically tag your Strava activities based on gear usage.
+- Automatically track gear usage based your Strava activities
 - Monitor usage-based or time-based maintenance intervals.
 - Visualize components and tasks with custom images.
 - Organize everything via a simple YAML configuration.

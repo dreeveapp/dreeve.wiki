@@ -32,7 +32,7 @@ services:
 * Add the following to your YAML config:
 
 ```yaml
-enabled: false
+enabled: true
 hashtagPrefix: 'sfs'
 ```
 

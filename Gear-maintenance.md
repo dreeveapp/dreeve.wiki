@@ -13,8 +13,7 @@ Keep track of your gear and stay on top of maintenance tasks with our **Gear Mai
 * It then calculates the usage of each attached component.
 * If the Strava activity title contains one of the configured hashtags, the app will reset the maintenance task and counters from the next activity onwards and will start re-tracking from 0 again.
 
-<img width="1624" alt="image" src="https://github.com/user-attachments/assets/6252f8ca-e563-4a10-8a46-0beed82b8d67" />
-
+https://github.com/user-attachments/assets/9be291ec-7de9-43be-b29f-e8da3c99d082
 
 ## 📦 Setup
 
@@ -35,8 +34,6 @@ services:
 enabled: true
 hashtagPrefix: 'sfs'
 ```
-
-* You’ll now see a new button in the top-right corner of the Gear Stats page.
 
 ## 🔩 Components
 

@@ -55,7 +55,68 @@ Each component represents a part of your gear that you want to track, such as a 
 ```
 
 Adding the tag `#sfs-chain-lubed` to your Strava activity title will reset the maintenance task and counters from the next activity onwards.
-There's a complete example of a config file [in the repository](https://github.com/robiningelbrecht/statistics-for-strava/blob/master/gear-maintenance.example.yml).
+There's a complete example of a config file [in the repository](https://github.com/robiningelbrecht/statistics-for-strava/blob/master/gear-maintenance.example.yml). 
+The following config is my own config used on https://statistics-for-strava.robiningelbrecht.be/gear-maintenance. You can use it as inspiration for you own:
+
+```yml
+enabled: true
+hashtagPrefix: 'sfs'
+components:
+  - tag: 'shimano-cn-m8100'
+    label: 'Shimano CN-M8100 XT & Ultegra 12 speed'
+    imgSrc: 'component-shimano-cn-m8100.wepb'
+    attachedTo:
+      - 'b15138725'
+    maintenance:
+      - tag: lubed
+        label: Lube
+        interval:
+          value: 300
+          unit: km
+      - tag: replaced
+        label: Replace
+        interval:
+          value: 900
+          unit: km
+  - tag: 'endurace-frame'
+    label: 'Frame'
+    imgSrc: 'component-canyon-frame.webp'
+    attachedTo:
+      - 'b15138725'
+    maintenance:
+      - tag: coated
+        label: Coat
+        interval:
+          value: 90
+          unit: days
+  - tag: 'shimano-ultrega-di2'
+    label: 'Shimano Ultegra Di2'
+    imgSrc: 'shimano-ultrega-di2.jpg'
+    attachedTo:
+      - 'b15138725'
+    maintenance:
+      - tag: recharged
+        label: Recharge
+        interval:
+          value: 2500
+          unit: km
+  - tag: 'zwift-ride-chain'
+    label: 'Zwift Ride Chain'
+    imgSrc: 'component-zwift-ride-chain.jpg'
+    attachedTo:
+      - 'b14964715'
+    maintenance:
+      - tag: lubed
+        label: Lube
+        interval:
+          value: 1000
+          unit: km
+gears:
+  - gearId: 'b14964715'
+    imgSrc: 'gear-zwift-ride.jpeg'
+  - gearId: 'b151387256'
+    imgSrc: 'canyon.webp'
+```
 
 ## ⚙️ Gears
 

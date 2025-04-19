@@ -56,6 +56,7 @@ Each component represents a part of your gear that you want to track, such as a 
 
 Adding the tag `#sfs-chain-lubed` to your Strava activity title will reset the maintenance task and counters from the next activity onwards.
 There's a complete example of a config file [in the repository](https://github.com/robiningelbrecht/statistics-for-strava/blob/master/gear-maintenance.example.yml). 
+
 The following config is my own config used on https://statistics-for-strava.robiningelbrecht.be/gear-maintenance. You can use it as inspiration for you own:
 
 ```yml
@@ -66,7 +67,7 @@ components:
     label: 'Shimano CN-M8100 XT & Ultegra 12 speed'
     imgSrc: 'component-shimano-cn-m8100.wepb'
     attachedTo:
-      - 'b15138725'
+      - 'bxxxxxx'
     maintenance:
       - tag: lubed
         label: Lube
@@ -82,7 +83,7 @@ components:
     label: 'Frame'
     imgSrc: 'component-canyon-frame.webp'
     attachedTo:
-      - 'b15138725'
+      - 'bxxxxxx'
     maintenance:
       - tag: coated
         label: Coat
@@ -93,7 +94,7 @@ components:
     label: 'Shimano Ultegra Di2'
     imgSrc: 'shimano-ultrega-di2.jpg'
     attachedTo:
-      - 'b15138725'
+      - 'bxxxxxx'
     maintenance:
       - tag: recharged
         label: Recharge
@@ -104,7 +105,7 @@ components:
     label: 'Zwift Ride Chain'
     imgSrc: 'component-zwift-ride-chain.jpg'
     attachedTo:
-      - 'b14964715'
+      - 'bxxxxxx'
     maintenance:
       - tag: lubed
         label: Lube
@@ -112,9 +113,9 @@ components:
           value: 1000
           unit: km
 gears:
-  - gearId: 'b14964715'
+  - gearId: 'bxxxxxx'
     imgSrc: 'gear-zwift-ride.jpeg'
-  - gearId: 'b151387256'
+  - gearId: 'bxxxxxx'
     imgSrc: 'canyon.webp'
 ```
 

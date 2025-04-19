@@ -37,7 +37,7 @@ hashtagPrefix: 'sfs'
 
 ## 🔩 Components
 
-Each component represents a part of your gear that you want to track, such as a chain, cassette, or brake pads.
+Each component represents a part of your gear that you want to track maintenance for, such as a chain, cassette, or brake pads.
 
 ```yaml
 - tag: 'chain'                 # Unique ID for the component

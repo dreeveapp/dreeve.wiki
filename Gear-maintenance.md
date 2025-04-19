@@ -10,7 +10,7 @@ Keep track of your gear and stay on top of maintenance tasks with our **Gear Mai
 ## 🧠 How It Works
 
 * Every time a Strava activity is synced, the system checks if the activity involves any of your tracked gear.
-* It then calculates the usage of each attached component.
+* It then calculates the usage of each attached component and updates the progress automatically.
 * If the Strava activity title contains one of the configured hashtags, the app will reset the maintenance task and counters from the next activity onwards and will start re-tracking from 0 again.
 
 https://github.com/user-attachments/assets/9be291ec-7de9-43be-b29f-e8da3c99d082

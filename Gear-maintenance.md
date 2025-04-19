@@ -40,13 +40,13 @@ hashtagPrefix: 'sfs'
 Each component represents a part of your gear that you want to track maintenance for, such as a chain, cassette, or brake pads.
 
 ```yaml
-- tag: 'chain'                 # Unique ID for the component
+- tag: 'chain'                 # Unique tag for the component
   label: 'Some cool chain'     # Friendly name for the UI
   imgSrc: 'chain.png'          # Optional image file in the same directory
   attachedTo:
     - 'g12337767'              # One or more Strava gear IDs
   maintenance:
-    - tag: lubed               # Unique ID for the task
+    - tag: lubed               # Unique tag for the task
       label: Lube              # Friendly name
       interval:
         value: 500

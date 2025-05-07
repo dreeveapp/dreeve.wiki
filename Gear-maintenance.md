@@ -142,12 +142,9 @@ Make sure the gearId matches your Strava gear, and the image is located in the s
 
 ## 🔍 How to Find Your Gear ID in Strava
 
-To attach components to specific gear in your config, you’ll need the gear ID from Strava. Here’s how to find it:
+To attach components to specific gear in your config, you’ll need the gear ID from Strava. You can find these IDs by clicking the question mark icon in the top-right corner:
 
-* Go to [strava.com](https://www.strava.com/) and log in.
-* Click your profile picture > Settings > My Gear.
-* Click on the name of the gear (e.g. your bike).
-* Look at the URL — the gear ID is the last part of it: https://www.strava.com/gear/g12345678
+![image](https://github.com/user-attachments/assets/4e7b8833-6d1d-4bdc-aae4-14ee7c4757a5)
 
 ## 🚀 Coming Soon
 

@@ -59,7 +59,7 @@ There's a complete example of a config file [in the repository](https://github.c
 
 ### Real life example
 
-The following config is my own config used on https://statistics-for-strava.robiningelbrecht.be/gear-maintenance. You can use it as inspiration for you own:
+The following config is my own config used on https://statistics-for-strava.robiningelbrecht.be/gear-maintenance. You can use it as inspiration for your own:
 
 ```yml
 enabled: true

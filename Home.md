@@ -17,8 +17,8 @@
 ---
 
 * [Why does it take so long to import my data?](/robiningelbrecht/statistics-for-strava/wiki#why-does-it-take-so-long-to-import-my-data)
-* [How do the `ATHLETE_WEIGHT_HISTORY` in the .env file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-athlete_weight_history-in-the-env-file-work)
-* [How do the `FTP_HISTORY` in the .env file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-ftp_history-in-the-env-file-work)
+* [How does the `athlete weight history` in the `config.yaml` file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-athlete_weight_history-in-the-env-file-work)
+* [How does the `ftp history` in the `config.yaml` file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-ftp_history-in-the-env-file-work)
 * [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/statistics-for-strava/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
 * [Is dark mode supported?](/robiningelbrecht/statistics-for-strava/wiki#is-dark-mode-supported)
 
@@ -28,16 +28,17 @@ Running the import for the first time can take a while, depending on how many ac
 
 By default the app will only import `250 new activities per run` to avoid hitting rate limits. You can change this number in the `.env` file. If you still hit the daily rate limit, the app will automatically import the remaining activities the next day(s). 
 
-## How does the `ATHLETE_WEIGHT_HISTORY` in the .env file work?
+## How does the `athlete weight history` in the `config.yaml` file work?
 
-The `ATHLETE_WEIGHT_HISTORY` is meant to represent a history or evolution of your body weight. It is needed to be able to calculate your relative power. Consider following example:
+The `athlete weight history` is meant to represent a history or evolution of your body weight. It is needed to be able to calculate your relative power. Consider following example:
 
-```bash
-ATHLETE_WEIGHT_HISTORY='{
-    "2024-11-21": 69.2,
-    "2023-04-03": 74.6,
-    "2023-01-01": 70.3
-}'
+```yml
+general:
+  athlete:
+    weight_history:
+      "2024-11-21": 69.2
+      "2023-04-03": 74.6
+      "2023-01-01": 70.3
 ```
 
 * For activities registered between `2023-01-01` and `2023-04-02` the weight `70.3` will be used
@@ -47,16 +48,17 @@ ATHLETE_WEIGHT_HISTORY='{
 > [!WARNING]
 > After each change to these values, you need to run the `app:strava:import-data` command again
 
-## How does the `FTP_HISTORY` in the .env file work?
+## How does the `ftp history` in the `config.yaml` file work?
 
-The `FTP_HISTORY` is meant to represent a history or evolution of your FTP. It is needed to be able to calculate activity intensity. Consider following example:
+The `ftp history` is meant to represent a history or evolution of your FTP. It is needed to be able to calculate activity intensity. Consider following example:
 
-```bash
-FTP_HISTORY='{
-    "2024-11-21": 243,
-    "2023-04-03": 209,
-    "2023-01-01": 200
-}'
+```yml
+general:
+  athlete:
+    ftp_history:
+      "2024-11-21": 243
+      "2023-04-03": 209
+      "2023-01-01": 200
 ```
 
 * For activities registered between `2023-01-01` and `2023-04-02` the FTP value `200` will be used
@@ -65,8 +67,10 @@ FTP_HISTORY='{
 
 If you do not know what FTP is or you don't need it, leave this value empty:
 
-```bash
-FTP_VALUES='[]'
+```yml
+general:
+  athlete:
+    ftp_history: []
 ```
 
 > [!WARNING]

@@ -1,8 +1,8 @@
 This is the list of sport types supported in the `.env` file. Make sure the values are exactly the same, they are case sensitive.
 
-```bash
-# Sport types to import. Leave empty to import all sport types
-SPORT_TYPES_TO_IMPORT='[]'
+```yml
+import:
+  sport_types: []
 ```
 
 ## Cycling

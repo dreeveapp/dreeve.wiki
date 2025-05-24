@@ -2,7 +2,7 @@ This is the list of sport types supported in the `.env` file. Make sure the valu
 
 ```yml
 import:
-  sport_types: []
+  sport_types_to_import: []
 ```
 
 ## Cycling

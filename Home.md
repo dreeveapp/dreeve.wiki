@@ -17,8 +17,8 @@
 ---
 
 * [Why does it take so long to import my data?](/robiningelbrecht/statistics-for-strava/wiki#why-does-it-take-so-long-to-import-my-data)
-* [How does the `athlete weight history` in the `config.yaml` file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-athlete_weight_history-in-the-env-file-work)
-* [How does the `ftp history` in the `config.yaml` file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-ftp_history-in-the-env-file-work)
+* [How does the `athlete weight history` in the `config.yaml` file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-athlete-weight-history-in-the-configyaml-file-work)
+* [How does the `ftp history` in the `config.yaml` file work?](/robiningelbrecht/statistics-for-strava/wiki#how-does-the-ftp-history-in-the-configyaml-file-work)
 * [A segment not tagged as a KOM in the segment filter?](/robiningelbrecht/statistics-for-strava/wiki#a-segment-not-tagged-as-a-kom-in-the-segment-filter)
 * [Is dark mode supported?](/robiningelbrecht/statistics-for-strava/wiki#is-dark-mode-supported)
 

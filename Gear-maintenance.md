@@ -27,7 +27,7 @@ services:
       - ./storage/gear-maintenance:/var/www/storage/gear-maintenance
 ```
 
-* Create a new file `config.yml` in `./storage/gear-maintenance`
+* Create a new file `gear-maintenance.yaml` in `./config`
 * Add the following to your YAML config:
 
 ```yaml
@@ -131,7 +131,7 @@ gears:
     imgSrc: 'gear1.png'
 ```
 
-Make sure the gearId matches your Strava gear, and the image is located in the same directory as this YAML config.
+Make sure the gearId matches your Strava gear, and the image is located in the `gear-maintenance`volume.
 
 ## ✅ Best Practices
 

@@ -24,6 +24,8 @@ services:
   app:
     image: robiningelbrecht/strava-statistics:latest
     volumes:
+      - ./config:/var/www/config/app
+      ...
       - ./storage/gear-maintenance:/var/www/storage/gear-maintenance
 ```
 

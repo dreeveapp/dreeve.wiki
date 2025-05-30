@@ -3,5 +3,5 @@
 * [Gear maintenance tracking](/robiningelbrecht/statistics-for-strava/wiki/Gear-maintenance)
 * [Advanced Scheduling](/robiningelbrecht/statistics-for-strava/wiki/Advanced-Scheduling)
 * [File permissions](/robiningelbrecht/statistics-for-strava/wiki/File-Permissions)
-* [Troubleshooting](/robiningelbrecht/statistics-for-strava/wiki/errors)
+* [Troubleshooting](/robiningelbrecht/statistics-for-strava/wiki/Troubleshooting)
 * [🚨 v2.0.0 Migration Notice: Breaking change](/robiningelbrecht/statistics-for-strava/wiki/%F0%9F%9A%A8-v2.0.0-Migration-Notice:-Breaking-Change)

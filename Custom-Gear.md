@@ -35,11 +35,13 @@ services:
 ```yaml
 # Enable or disable custom gear support
 enabled: true
-# Prefix used to detect gear in activity hashtags (e.g. #sfs)
+# Prefix for the hashtags used in the Strava activity title
 hashtagPrefix: sfs
 # List of custom gear entries
 customGears:
-    # A short, hashtag-friendly identifier
+    # Tag to be added to the Strava activity title.
+    # Will be combined with the hashtag-prefix and must be unique across all customGears
+    # Example: #sfs-peddle-board
   - tag: peddle-board
     # The readable name to display in the UI
     label: Peddle Board

@@ -1,5 +1,6 @@
 * [Home](/robiningelbrecht/statistics-for-strava/wiki)
 * [Supported Sport Types](/robiningelbrecht/statistics-for-strava/wiki/Supported-sport-types)
+* [Custom gear](/robiningelbrecht/statistics-for-strava/wiki/Custom-Gear)
 * [Gear maintenance tracking](/robiningelbrecht/statistics-for-strava/wiki/Gear-maintenance)
 * [Advanced Scheduling](/robiningelbrecht/statistics-for-strava/wiki/Advanced-Scheduling)
 * [File permissions](/robiningelbrecht/statistics-for-strava/wiki/File-Permissions)

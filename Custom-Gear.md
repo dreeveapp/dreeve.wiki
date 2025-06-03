@@ -1,10 +1,10 @@
-Statistics for Strava allows you to manage custom gear! This is useful for gear that Strava doesn't allow you to track. For example:
+Statistics for Strava allows you to manage custom gear. This is useful for gear that Strava doesn't allow you to track. For example:
 
-* Skateboard
-* Peddleboard
-* Snowboard
-* Kayak
-* Kite
+* Skateboards
+* Peddleboards
+* Snowboards
+* Kayaks
+* Kites
 * ...
 
 ---

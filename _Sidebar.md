@@ -3,5 +3,6 @@
 * [Custom gear](/robiningelbrecht/statistics-for-strava/wiki/Custom-Gear)
 * [Gear maintenance tracking](/robiningelbrecht/statistics-for-strava/wiki/Gear-maintenance)
 * [Advanced Scheduling](/robiningelbrecht/statistics-for-strava/wiki/Advanced-Scheduling)
+* [Troubleshooting](/robiningelbrecht/statistics-for-strava/wiki/Troubleshooting)
 * [File permissions](/robiningelbrecht/statistics-for-strava/wiki/File-Permissions)
 * [🚨 v2.0.0 Migration Notice: Breaking change](/robiningelbrecht/statistics-for-strava/wiki/%F0%9F%9A%A8-v2.0.0-Migration-Notice:-Breaking-Change)
